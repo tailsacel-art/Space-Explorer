@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema Solar | Space Explorer</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #15153d, #03030e 75%);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+h1 {
+    color: #8be9ff;
+    padding: 20px;
+}
+
+p { color: #ccc; }
+
+.solar-system {
+    position: relative;
+    width:  min(90vw, 650px);
+    height: min(90vw, 650px);
+    margin: 35px auto;
+}
+
+.sun {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    background: #ffb52e;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 45px #ff9d00;
+}
+
+.orbit {
+    position: absolute;
+    border: 1px solid #ffffff35;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: rotate linear infinite;
+}
+
+.orbit span {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+}
+
+.mercury { width: 100px; height: 100px; animation-duration: 4s; }
+.venus { width: 160px; height: 160px; animation-duration: 7s; }
+.earth { width: 225px; height: 225px; animation-duration: 10s; }
+.mars { width: 290px; height: 290px; animation-duration: 13s; }
+.jupiter { width: 365px; height: 365px; animation-duration: 18s; }
+.saturn { width: 440px; height: 440px; animation-duration: 22s; }
+.uranus { width: 515px; height: 515px; animation-duration: 27s; }
+.neptune { width: 590px; height: 590px; animation-duration: 32s; }
+
+.mercury span { width: 9px; height: 9px; background: gray; }
+.venus span { width: 13px; height: 13px; background: #e5a65a; }
+.earth span { width: 15px; height: 15px; background: #268bff; }
+.mars span { width: 12px; height: 12px; background: #ed543b; }
+.jupiter span { width: 28px; height: 28px; background: #d6a16e; }
+.saturn span { width: 24px; height: 24px; background: #e6d09b; }
+.uranus span { width: 20px; height: 20px; background: #77e5df; }
+.neptune span { width: 19px; height: 19px; background: #426dff; }
+
+@keyframes rotate {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.info {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff12;
+    border-radius: 15px;
+}
+
+button {
+    background: #536dfe;
+    border: 0;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media(max-width: 500px) {
+    .solar-system {
+        transform: scale(.75);
+        transform-origin: top center;
+        margin-bottom: -140px;
+    }
+}
+</style>
+</head>
+<body>
+
+<h1>🪐 Nuestro Sistema Solar</h1>
+<p>¡Observa los planetas girando alrededor del Sol!</p>
+
+<div class="solar-system">
+    <div class="sun"></div>
+    <div class="orbit mercury"><span></span></div>
+    <div class="orbit venus"><span></span></div>
+    <div class="orbit earth"><span></span></div>
+    <div class="orbit mars"><span></span></div>
+    <div class="orbit jupiter"><span></span></div>
+    <div class="orbit saturn"><span></span></div>
+    <div class="orbit uranus"><span></span></div>
+    <div class="orbit neptune"><span></span></div>
+</div>
+
+<div class="info">
+    <h2>🌌 ¡Bienvenido, explorador!</h2>
+    <p>El Sistema Solar tiene ocho planetas que orbitan alrededor del Sol.</p>
+    <button onclick="alert('¡Próximamente podrás explorar cada planeta! 🚀')">
+        Explorar universo
+    </button>
+</div>
+
+</body>
+</html>
