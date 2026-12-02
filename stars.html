@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estrellas | Space Explorer</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #05051b, #171044);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+h1 { color: #ffe58a; }
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 15px;
+}
+
+.stars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+}
+
+.icon {
+    font-size: 65px;
+}
+
+h2 { color: #ffe58a; }
+
+p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+button {
+    background: #7964ff;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #a08fff;
+}
+
+#fact {
+    background: #ffffff15;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>⭐ Explorador de Estrellas</h1>
+    <p>¡Descubre las gigantes luminosas del universo!</p>
+</header>
+
+<main class="container">
+    <section class="stars">
+
+        <article class="card">
+            <div class="icon">☀️</div>
+            <h2>El Sol</h2>
+            <p>Es la estrella de nuestro sistema solar y nos proporciona luz y calor.</p>
+        </article>
+
+        <article class="card">
+            <div class="icon">🔴</div>
+            <h2>Betelgeuse</h2>
+            <p>Una estrella supergigante roja situada en la constelación de Orión.</p>
+        </article>
+
+        <article class="card">
+            <div class="icon">🔵</div>
+            <h2>Rigel</h2>
+            <p>Una estrella supergigante azul muy brillante de la constelación de Orión.</p>
+        </article>
+
+        <article class="card">
+            <div class="icon">✨</div>
+            <h2>Sirio</h2>
+            <p>Es la estrella más brillante del cielo nocturno vista desde la Tierra.</p>
+        </article>
+
+    </section>
+
+    <section id="fact">
+        <h2>🌠 Dato espacial</h2>
+        <p id="factText">¡Las estrellas pueden tener diferentes tamaños, colores y temperaturas!</p>
+        <button onclick="newFact()">Otro dato curioso</button>
+    </section>
+</main>
+
+<footer>
+    🌌 Space Explorer © 2026
+</footer>
+
+<script>
+const facts = [
+    "Las estrellas azules suelen ser más calientes que las rojas.",
+    "El Sol es una estrella de tipo enana amarilla.",
+    "Algunas estrellas son millones de veces más luminosas que el Sol.",
+    "La luz de algunas estrellas tarda miles de años en llegar hasta nosotros.",
+    "Las estrellas nacen en enormes nubes de gas y polvo."
+];
+
+function newFact() {
+    const random = Math.floor(Math.random() * facts.length);
+    document.getElementById("factText").textContent = facts[random];
+}
+</script>
+
+</body>
+</html>
