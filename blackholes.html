@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agujeros Negros | Space Explorer</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #301044, #050510 70%);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+h1 { color: #ff9d67; }
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+}
+
+.icon { font-size: 65px; }
+
+h2 { color: #ffad80; }
+
+p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.info {
+    background: #ffffff12;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+button {
+    background: #b34dff;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🕳️ Explorador de Agujeros Negros</h1>
+    <p>¡Descubre los objetos más misteriosos del universo!</p>
+</header>
+
+<main class="container">
+
+<section class="cards">
+
+<article class="card">
+<div class="icon">🕳️</div>
+<h2>¿Qué es?</h2>
+<p>Es una región del espacio donde la gravedad es tan intensa que ni siquiera la luz puede escapar.</p>
+</article>
+
+<article class="card">
+<div class="icon">🌌</div>
+<h2>Supermasivos</h2>
+<p>Son agujeros negros gigantes que pueden tener millones o miles de millones de masas solares.</p>
+</article>
+
+<article class="card">
+<div class="icon">⭐</div>
+<h2>Estelares</h2>
+<p>Se forman cuando ciertas estrellas muy masivas colapsan al final de sus vidas.</p>
+</article>
+
+<article class="card">
+<div class="icon">🌀</div>
+<h2>Horizonte de sucesos</h2>
+<p>Es el límite a partir del cual nada puede escapar del agujero negro.</p>
+</article>
+
+</section>
+
+<section class="info">
+<h2>🔭 Datos curiosos</h2>
+<p id="fact">Los agujeros negros no son aspiradoras cósmicas: su gravedad depende de su masa y distancia.</p>
+<button onclick="newFact()">Otro dato curioso</button>
+</section>
+
+</main>
+
+<footer>
+🌌 Space Explorer © 2026
+</footer>
+
+<script>
+const facts = [
+"El centro de nuestra galaxia alberga un agujero negro supermasivo llamado Sagitario A*.",
+"Los agujeros negros pueden deformar el espacio y el tiempo.",
+"Algunos agujeros negros tienen discos de gas extremadamente calientes.",
+"Los agujeros negros no emiten luz desde dentro de su horizonte de sucesos.",
+"La primera imagen de la sombra de un agujero negro se publicó en 2019."
+];
+
+function newFact() {
+    const random = Math.floor(Math.random() * facts.length);
+    document.getElementById("fact").textContent = facts[random];
+}
+</script>
+
+</body>
+  </html>
+  
