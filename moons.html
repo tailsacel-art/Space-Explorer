@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunas | Space Explorer</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #080820, #17264c);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+h1 { color: #a9d8ff; }
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 15px;
+}
+
+.moons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+}
+
+.icon { font-size: 65px; }
+
+h2 { color: #a9d8ff; }
+
+p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.info {
+    background: #ffffff12;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+button {
+    background: #397de0;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🌙 Explorador de Lunas</h1>
+    <p>¡Descubre los satélites naturales del espacio!</p>
+</header>
+
+<main class="container">
+
+<section class="moons">
+
+<article class="card">
+<div class="icon">🌕</div>
+<h2>La Luna</h2>
+<p>Es el satélite natural de la Tierra. Influye en las mareas de nuestro planeta.</p>
+</article>
+
+<article class="card">
+<div class="icon">🟠</div>
+<h2>Titán</h2>
+<p>Es la luna más grande de Saturno. Tiene lagos y mares de metano y etano líquidos.</p>
+</article>
+
+<article class="card">
+<div class="icon">❄️</div>
+<h2>Europa</h2>
+<p>Es una luna de Júpiter que podría tener un océano de agua líquida bajo su hielo.</p>
+</article>
+
+<article class="card">
+<div class="icon">💧</div>
+<h2>Encélado</h2>
+<p>Es una luna de Saturno que expulsa chorros de agua y hielo al espacio.</p>
+</article>
+
+</section>
+
+<section class="info">
+<h2>🔭 Datos curiosos</h2>
+<p id="fact">Algunos planetas tienen decenas de lunas.</p>
+<button onclick="newFact()">Otro dato curioso</button>
+</section>
+
+</main>
+
+<footer>
+🌌 Space Explorer © 2026
+</footer>
+
+<script>
+const facts = [
+"Júpiter tiene muchas lunas conocidas.",
+"La Luna se aleja lentamente de la Tierra.",
+"Titán tiene una atmósfera densa.",
+"Europa podría tener más agua líquida que todos los océanos terrestres juntos.",
+"Encélado tiene géiseres que expulsan material al espacio."
+];
+
+function newFact() {
+    const random = Math.floor(Math.random() * facts.length);
+    document.getElementById("fact").textContent = facts[random];
+}
+</script>
+
+</body>
+</html>
