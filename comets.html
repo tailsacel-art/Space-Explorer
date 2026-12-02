@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cometas | Space Explorer</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #080820, #18234a);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+h1 { color: #8be9ff; }
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 15px;
+}
+
+.comets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+}
+
+.icon { font-size: 65px; }
+
+h2 { color: #8be9ff; }
+
+p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.info {
+    background: #ffffff12;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+button {
+    background: #3285c9;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>☄️ Explorador de Cometas</h1>
+    <p>¡Descubre los viajeros helados del universo!</p>
+</header>
+
+<main class="container">
+
+<section class="comets">
+
+<article class="card">
+<div class="icon">☄️</div>
+<h2>Cometa Halley</h2>
+<p>Es uno de los cometas más famosos. Regresa cerca del Sol aproximadamente cada 76 años.</p>
+</article>
+
+<article class="card">
+<div class="icon">❄️</div>
+<h2>Cometa de hielo</h2>
+<p>Los cometas contienen hielo, polvo y rocas. Al acercarse al Sol pueden desarrollar una cola.</p>
+</article>
+
+<article class="card">
+<div class="icon">🌠</div>
+<h2>Cola del cometa</h2>
+<p>La radiación y el viento solar empujan el gas y el polvo, formando colas que apuntan aproximadamente en dirección contraria al Sol.</p>
+</article>
+
+<article class="card">
+<div class="icon">🌌</div>
+<h2>Nube de Oort</h2>
+<p>Es una enorme región hipotética y distante que podría ser el origen de muchos cometas de período largo.</p>
+</article>
+
+</section>
+
+<section class="info">
+<h2>🔭 Dato curioso</h2>
+<p id="fact">Los cometas pueden tener dos colas: una de polvo y otra de iones.</p>
+<button onclick="newFact()">Otro dato curioso</button>
+</section>
+
+</main>
+
+<footer>
+🌌 Space Explorer © 2026
+</footer>
+
+<script>
+const facts = [
+"El núcleo de un cometa puede estar formado por hielo, polvo y roca.",
+"El cometa Halley fue visto por última vez en 1986 y se espera que regrese en 2061.",
+"Las colas de los cometas pueden alcanzar millones de kilómetros.",
+"Los cometas pueden viajar durante miles de años alrededor del Sol.",
+"Algunos cometas tienen órbitas muy alargadas."
+];
+
+function newFact() {
+    const random = Math.floor(Math.random() * facts.length);
+    document.getElementById("fact").textContent = facts[random];
+}
+</script>
+
+</body>
+</html>
