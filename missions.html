@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Misiones Espaciales | Space Explorer</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #07071c, #102d50);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+h1 { color: #77d9ff; }
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 15px;
+}
+
+.missions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+}
+
+.icon { font-size: 65px; }
+
+h2 { color: #77d9ff; }
+
+p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.info {
+    background: #ffffff12;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+button {
+    background: #2585c5;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🚀 Misiones Espaciales</h1>
+    <p>¡Descubre las aventuras de la humanidad en el espacio!</p>
+</header>
+
+<main class="container">
+
+<section class="missions">
+
+<article class="card">
+<div class="icon">🌕</div>
+<h2>Apolo 11</h2>
+<p>En 1969, Neil Armstrong y Buzz Aldrin caminaron sobre la Luna por primera vez.</p>
+</article>
+
+<article class="card">
+<div class="icon">🔴</div>
+<h2>Mars Rover</h2>
+<p>Los vehículos exploradores de Marte estudian su superficie, rocas y clima.</p>
+</article>
+
+<article class="card">
+<div class="icon">🛰️</div>
+<h2>Voyager</h2>
+<p>Las sondas Voyager 1 y 2 exploran el espacio interestelar después de visitar planetas gigantes.</p>
+</article>
+
+<article class="card">
+<div class="icon">🔭</div>
+<h2>James Webb</h2>
+<p>El telescopio espacial James Webb observa galaxias, estrellas y planetas lejanos.</p>
+</article>
+
+</section>
+
+<section class="info">
+<h2>🌌 Dato curioso</h2>
+<p id="fact">La misión Apolo 11 llegó a la Luna el 20 de julio de 1969.</p>
+<button onclick="newFact()">Otro dato curioso</button>
+</section>
+
+</main>
+
+<footer>
+🌌 Space Explorer © 2026
+</footer>
+
+<script>
+const facts = [
+"Voyager 1 fue lanzada en 1977.",
+"El telescopio James Webb fue lanzado en 2021.",
+"Perseverance aterrizó en Marte en 2021.",
+"Apolo 11 fue la primera misión tripulada en llevar humanos a la superficie lunar.",
+"Voyager 2 visitó Júpiter, Saturno, Urano y Neptuno."
+];
+
+function newFact() {
+    const random = Math.floor(Math.random() * facts.length);
+    document.getElementById("fact").textContent = facts[random];
+}
+</script>
+
+</body>
+</html>
