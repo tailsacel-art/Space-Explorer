@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asteroides | Space Explorer</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #090919, #25213d);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+h1 { color: #ffc77d; }
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 15px;
+}
+
+.asteroids {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+}
+
+.icon { font-size: 65px; }
+
+h2 { color: #ffc77d; }
+
+p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.info {
+    background: #ffffff12;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+button {
+    background: #bd7939;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🪨 Explorador de Asteroides</h1>
+    <p>¡Descubre las rocas espaciales!</p>
+</header>
+
+<main class="container">
+
+<section class="asteroids">
+
+<article class="card">
+<div class="icon">🪨</div>
+<h2>¿Qué es un asteroide?</h2>
+<p>Es un pequeño cuerpo rocoso que orbita alrededor del Sol.</p>
+</article>
+
+<article class="card">
+<div class="icon">🌌</div>
+<h2>Cinturón de asteroides</h2>
+<p>Es una región situada entre las órbitas de Marte y Júpiter donde hay muchísimos asteroides.</p>
+</article>
+
+<article class="card">
+<div class="icon">🌑</div>
+<h2>Ceres</h2>
+<p>Es el objeto más grande del cinturón principal de asteroides y está clasificado como planeta enano.</p>
+</article>
+
+<article class="card">
+<div class="icon">💥</div>
+<h2>Impactos espaciales</h2>
+<p>Algunos asteroides pueden chocar con planetas y dejar enormes cráteres.</p>
+</article>
+
+</section>
+
+<section class="info">
+<h2>🔭 Datos curiosos</h2>
+<p id="fact">Los asteroides tienen diferentes tamaños y formas.</p>
+<button onclick="newFact()">Otro dato curioso</button>
+</section>
+
+</main>
+
+<footer>
+🌌 Space Explorer © 2026
+</footer>
+
+<script>
+const facts = [
+"El cinturón principal está entre Marte y Júpiter.",
+"Algunos asteroides tienen pequeñas lunas.",
+"Ceres tiene una forma casi esférica.",
+"Los asteroides pueden estar hechos de roca, metal o ambos.",
+"Los científicos estudian asteroides para conocer el origen del Sistema Solar."
+];
+
+function newFact() {
+    const random = Math.floor(Math.random() * facts.length);
+    document.getElementById("fact").textContent = facts[random];
+}
+</script>
+
+</body>
+</html>
